@@ -1,3 +1,4 @@
 theme:
 title: guardian-shield.io
 description: web2,3-blockchain security platform
+include: [.well-known]
